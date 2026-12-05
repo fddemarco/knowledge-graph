@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_My Reviews/Communication, Thinking & Growth/Book - Are your Lights On.md",
+                "file": "_My Reviews/Career development/Book - The Pragmatic Programmer.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Book - Are your Lights On"
+              "title": "Book - The Pragmatic Programmer"
             }
           }
         ]
@@ -173,7 +173,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_My Reviews/Communication, Thinking & Growth/Book - Are your Lights On.md",
+                "file": "_My Reviews/Career development/Book - The Pragmatic Programmer.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -202,8 +202,9 @@
   },
   "active": "18e61c71a4cd4038",
   "lastOpenFiles": [
-    "_My Reviews/Data Engineering/Book - Data Mesh.md",
     "_My Reviews/Communication, Thinking & Growth/Book - Are your Lights On.md",
+    "_My Reviews/Career development/Untitled.md",
+    "_My Reviews/Data Engineering/Book - Data Mesh.md",
     "Untitled.base",
     "_My Reviews/Communication, Thinking & Growth",
     "_My Reviews/Product Thinking/Book - Crossing the Chasm.md",
